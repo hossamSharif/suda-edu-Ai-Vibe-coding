@@ -1,0 +1,513 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "windows"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DIRECT_URL")
+}
+
+// User entity with authentication and profile management
+model User {
+  id                      String                   @id @default(uuid())
+  email                   String                   @unique
+  name                    String
+  avatar                  String?
+  bio                     String?
+  role                    UserRole                 @default(USER)
+  language                Language                 @default(AR)
+  isRTL                   Boolean                  @default(true)
+  isVerified              Boolean                  @default(false)
+  notificationsEnabled    Boolean                  @default(true)
+  emailNotifications      Boolean                  @default(true)
+  learningPreferences     Json?
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  // Relationships
+  subscriptions           Subscription[]
+  submissions             ExaminationSubmission[]
+  certificates            Certificate[]
+  reviews                 Review[]
+  evaluatedSubmissions    ExaminationSubmission[]  @relation("EvaluatedBy")
+  approvedSubscriptions   Subscription[]           @relation("ApprovedBy")
+  moderatedReviews        Review[]                 @relation("ModeratedBy")
+
+  @@map("users")
+}
+
+// Organization metadata for course branding
+model Organization {
+  id                      String    @id @default(uuid())
+  name                    String
+  nameTranslations        Json?
+  description             String?
+  descriptionTranslations Json?
+  logo                    String?
+  contactEmail            String?
+  website                 String?
+  isActive                Boolean   @default(true)
+  createdAt               DateTime  @default(now())
+  updatedAt               DateTime  @updatedAt
+
+  // Relationships
+  courses                 Course[]
+
+  @@map("organizations")
+}
+
+// Course entity with content and subscription management
+model Course {
+  id                      String                   @id @default(uuid())
+  title                   String
+  titleTranslations       Json?
+  description             String
+  descriptionTranslations Json?
+  thumbnail               String?
+  syllabus                String?
+  syllabusTranslations    Json?
+  estimatedDuration       Int?
+  level                   CourseLevel              @default(BEGINNER)
+  
+  // Organization & Metadata
+  organizationId          String
+  organization            Organization             @relation(fields: [organizationId], references: [id])
+  categoryId              String?
+  category                Category?                @relation(fields: [categoryId], references: [id])
+  instructorName          String?
+  instructorBio           String?
+  instructorAvatar        String?
+  
+  // Subscription & Visibility
+  subscriptionType        SubscriptionType         @default(FREE)
+  price                   Decimal?
+  currency                String                   @default("SAR")
+  isPublic                Boolean                  @default(false)
+  isFeatured              Boolean                  @default(false)
+  isApproved              Boolean                  @default(false)
+  
+  // Analytics
+  enrollmentCount         Int                      @default(0)
+  averageRating           Decimal?
+  reviewCount             Int                      @default(0)
+  
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+  publishedAt             DateTime?
+
+  // Relationships
+  modules                 Module[]
+  examinations            Examination[]
+  subscriptions           Subscription[]
+  certificates            Certificate[]
+  reviews                 Review[]
+  prerequisiteCourses     Examination[]            @relation("PrerequisiteCourse")
+
+  @@map("courses")
+}
+
+// Hierarchical course categorization system
+model Category {
+  id                      String                   @id @default(uuid())
+  name                    String
+  nameTranslations        Json?
+  description             String?
+  descriptionTranslations Json?
+  icon                    String?
+  color                   String?
+  
+  // Hierarchy
+  parentCategoryId        String?
+  parentCategory          Category?                @relation("CategoryHierarchy", fields: [parentCategoryId], references: [id])
+  subCategories           Category[]               @relation("CategoryHierarchy")
+  displayOrder            Int                      @default(0)
+  
+  isVisible               Boolean                  @default(true)
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  // Relationships
+  courses                 Course[]
+
+  @@map("categories")
+}
+
+// Course structure organization (chapters/sections)
+model Module {
+  id                      String                   @id @default(uuid())
+  courseId                String
+  course                  Course                   @relation(fields: [courseId], references: [id])
+  title                   String
+  titleTranslations       Json?
+  description             String?
+  descriptionTranslations Json?
+  displayOrder            Int
+  isPublished             Boolean                  @default(false)
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  // Relationships
+  lessons                 Lesson[]
+
+  @@map("modules")
+}
+
+// Individual learning content within modules
+model Lesson {
+  id                      String                   @id @default(uuid())
+  moduleId                String
+  module                  Module                   @relation(fields: [moduleId], references: [id])
+  title                   String
+  titleTranslations       Json?
+  content                 String?
+  contentTranslations     Json?
+  
+  // Media Content
+  videoUrl                String?
+  videoDuration           Int?
+  attachments             Json?
+  
+  // Structure
+  displayOrder            Int
+  isPreview               Boolean                  @default(false)
+  estimatedDuration       Int?
+  
+  isPublished             Boolean                  @default(false)
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  @@map("lessons")
+}
+
+// Assessment system with manual evaluation support
+model Examination {
+  id                      String                   @id @default(uuid())
+  courseId                String
+  course                  Course                   @relation(fields: [courseId], references: [id])
+  title                   String
+  titleTranslations       Json?
+  description             String?
+  descriptionTranslations Json?
+  instructions            String?
+  instructionsTranslations Json?
+  
+  // Exam Configuration
+  timeLimit               Int?
+  passingScore            Decimal
+  maxAttempts             Int?
+  isRandomized            Boolean                  @default(false)
+  
+  // Availability
+  availableFrom           DateTime?
+  availableUntil          DateTime?
+  prerequisiteCourseId    String?
+  prerequisiteCourse      Course?                  @relation("PrerequisiteCourse", fields: [prerequisiteCourseId], references: [id])
+  
+  // Manual Evaluation Settings
+  requiresManualEvaluation Boolean                 @default(true)
+  evaluationInstructions  String?
+  
+  isPublished             Boolean                  @default(false)
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  // Relationships
+  questions               Question[]
+  submissions             ExaminationSubmission[]
+
+  @@map("examinations")
+}
+
+// Individual questions within examinations
+model Question {
+  id                      String                   @id @default(uuid())
+  examinationId           String
+  examination             Examination              @relation(fields: [examinationId], references: [id])
+  type                    QuestionType
+  
+  questionText            String
+  questionTextTranslations Json?
+  explanation             String?
+  explanationTranslations Json?
+  
+  // Question Configuration
+  points                  Decimal
+  allowPartialCredit      Boolean                  @default(false)
+  displayOrder            Int
+  
+  // Multiple Choice Specific
+  options                 Json?
+  
+  // Manual Evaluation
+  evaluationRubric        String?
+  expectedKeywords        Json?
+  
+  isRequired              Boolean                  @default(true)
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  // Relationships
+  answers                 Answer[]
+
+  @@map("questions")
+}
+
+// User enrollment and payment tracking
+model Subscription {
+  id                      String                   @id @default(uuid())
+  userId                  String
+  user                    User                     @relation(fields: [userId], references: [id])
+  courseId                String
+  course                  Course                   @relation(fields: [courseId], references: [id])
+  
+  // Payment Information
+  subscriptionType        SubscriptionType
+  paymentMethod           PaymentMethod            @default(FREE)
+  paymentStatus           PaymentStatus            @default(PENDING)
+  
+  // Offline Payment Workflow
+  paymentProof            String?
+  adminNotes              String?
+  
+  // Stripe Integration
+  stripePaymentIntentId   String?
+  stripeCustomerId        String?
+  
+  // Pricing
+  amount                  Decimal?
+  currency                String                   @default("SAR")
+  
+  // Status Management
+  status                  SubscriptionStatus       @default(PENDING)
+  approvedAt              DateTime?
+  approvedBy              String?
+  approver                User?                    @relation("ApprovedBy", fields: [approvedBy], references: [id])
+  
+  // Access Control
+  accessExpiresAt         DateTime?
+  
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  @@unique([userId, courseId])
+  @@map("subscriptions")
+}
+
+// User examination attempts with manual evaluation tracking
+model ExaminationSubmission {
+  id                      String                   @id @default(uuid())
+  userId                  String
+  user                    User                     @relation(fields: [userId], references: [id])
+  examinationId           String
+  examination             Examination              @relation(fields: [examinationId], references: [id])
+  attemptNumber           Int
+  
+  // Submission Status
+  status                  SubmissionStatus         @default(IN_PROGRESS)
+  
+  // Timing
+  startedAt               DateTime                 @default(now())
+  submittedAt             DateTime?
+  timeSpent               Int?
+  
+  // Evaluation
+  evaluatedBy             String?
+  evaluator               User?                    @relation("EvaluatedBy", fields: [evaluatedBy], references: [id])
+  evaluatedAt             DateTime?
+  
+  // Scoring
+  totalPoints             Decimal?
+  obtainedPoints          Decimal?
+  percentage              Decimal?
+  passed                  Boolean?
+  
+  // Feedback
+  overallFeedback         String?
+  improvementSuggestions  String?
+  
+  // Priority for evaluation queue
+  evaluationPriority      Int                      @default(0)
+  
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  // Relationships
+  answers                 Answer[]
+  certificates            Certificate[]
+
+  @@map("examination_submissions")
+}
+
+// Individual question responses within submissions
+model Answer {
+  id                      String                   @id @default(uuid())
+  submissionId            String
+  submission              ExaminationSubmission    @relation(fields: [submissionId], references: [id])
+  questionId              String
+  question                Question                 @relation(fields: [questionId], references: [id])
+  
+  // Response Content
+  answerText              String?
+  selectedOptions         Json?
+  
+  // Manual Evaluation
+  evaluatorComments       String?
+  pointsAwarded           Decimal?
+  isCorrect               Boolean?
+  
+  // Auto-save Support
+  isDraft                 Boolean                  @default(true)
+  lastAutoSaveAt          DateTime?
+  
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  @@unique([submissionId, questionId])
+  @@map("answers")
+}
+
+// Digital certificates awarded after successful evaluation
+model Certificate {
+  id                      String                   @id @default(uuid())
+  userId                  String
+  user                    User                     @relation(fields: [userId], references: [id])
+  courseId                String
+  course                  Course                   @relation(fields: [courseId], references: [id])
+  submissionId            String
+  submission              ExaminationSubmission    @relation(fields: [submissionId], references: [id])
+  
+  // Certificate Details
+  certificateNumber       String                   @unique
+  recipientName           String
+  courseName              String
+  organizationName        String
+  
+  // Verification
+  verificationCode        String                   @unique
+  qrCodeUrl               String?
+  
+  // Multi-language Support
+  language                Language                 @default(AR)
+  certificateTemplateId   String?
+  
+  // File Storage
+  pdfUrl                  String?
+  
+  // Metadata
+  issuedAt                DateTime                 @default(now())
+  expiresAt               DateTime?
+  isRevoked               Boolean                  @default(false)
+  revokedAt               DateTime?
+  revokedReason           String?
+  
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  @@map("certificates")
+}
+
+// Course review and rating system
+model Review {
+  id                      String                   @id @default(uuid())
+  userId                  String
+  user                    User                     @relation(fields: [userId], references: [id])
+  courseId                String
+  course                  Course                   @relation(fields: [courseId], references: [id])
+  
+  // Review Content
+  rating                  Int
+  title                   String?
+  comment                 String?
+  
+  // Moderation
+  status                  ReviewStatus             @default(PENDING)
+  moderatedBy             String?
+  moderator               User?                    @relation("ModeratedBy", fields: [moderatedBy], references: [id])
+  moderatedAt             DateTime?
+  moderationReason        String?
+  
+  // Helpfulness Tracking
+  helpfulCount            Int                      @default(0)
+  
+  isAnonymous             Boolean                  @default(false)
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+
+  @@unique([userId, courseId])
+  @@map("reviews")
+}
+
+// Enums
+enum UserRole {
+  USER
+  ADMIN
+  ORGANIZATION_ADMIN
+  EVALUATOR
+}
+
+enum Language {
+  AR
+  EN
+  ES
+  FR
+}
+
+enum CourseLevel {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum SubscriptionType {
+  FREE
+  PAID
+  OFFLINE_PAYMENT
+}
+
+enum PaymentMethod {
+  STRIPE
+  BANK_TRANSFER
+  CASH
+  FREE
+}
+
+enum PaymentStatus {
+  PENDING
+  COMPLETED
+  FAILED
+  REFUNDED
+}
+
+enum SubscriptionStatus {
+  PENDING
+  UNDER_REVIEW
+  APPROVED
+  REJECTED
+  ACTIVE
+  EXPIRED
+}
+
+enum SubmissionStatus {
+  IN_PROGRESS
+  SUBMITTED
+  UNDER_EVALUATION
+  EVALUATION_COMPLETE
+}
+
+enum QuestionType {
+  MULTIPLE_CHOICE
+  TRUE_FALSE
+  ESSAY
+  SHORT_ANSWER
+}
+
+enum ReviewStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  FLAGGED
+}

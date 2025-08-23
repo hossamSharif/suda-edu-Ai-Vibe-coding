@@ -1,0 +1,511 @@
+
+> suda-edu-ai@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.4.6
+   - Local:        http://localhost:3000
+   - Network:      http://10.255.255.254:3000
+
+ ✓ Starting...
+ ✓ Ready in 55.8s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 3.6s (195 modules)
+ ○ Compiling /[locale] ...
+Request timed out after 3000ms
+
+Retrying 1/3...
+Request timed out after 3000ms
+
+Retrying 1/3...
+Request timed out after 3000ms
+
+Retrying 1/3...
+ ✓ Compiled /[locale] in 31.1s (763 modules)
+ HEAD /ar 404 in 368ms
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '548647520'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '63130240'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#OutletBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '63328649'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/async-metadata.js#AsyncMetadataOutlet" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2122331904'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '721631744'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2085056768'
+}
+ GET /ar 200 in 20484ms
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ GET /ar 200 in 21921ms
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '548647520'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '63130240'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#OutletBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '63328649'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/async-metadata.js#AsyncMetadataOutlet" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2122331904'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '721631744'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2085056768'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3267977033'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2522418373'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '879788997'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2396299436'
+}
+[0m[7m Server [0m  Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436',
+  page: '/ar'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ ○ Compiling /_error ...
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '548647520'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '63130240'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#OutletBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '63328649'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/async-metadata.js#AsyncMetadataOutlet" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2122331904'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '721631744'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2085056768'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3267977033'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2522418373'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '879788997'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2396299436'
+}
+[0m[7m Server [0m  Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436',
+  page: '/ar'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '548647520'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '63130240'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#OutletBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '63328649'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/async-metadata.js#AsyncMetadataOutlet" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2122331904'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '721631744'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2085056768'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ GET /ar 200 in 40514ms
+ ✓ Compiled /_error in 54s (1073 modules)
+ GET /ar 500 in 61461ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1911ms (676 modules)
+ GET /favicon.ico 200 in 3500ms
+ GET /ar 404 in 1046ms
+ GET /favicon.ico 200 in 207ms
+ GET /favicon.ico 200 in 136ms
+ GET /favicon.ico 200 in 136ms
+ GET /ar 404 in 552ms
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '548647520'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '63130240'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/layout-router.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '4175834960'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/render-from-template-context.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '144668144'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#OutletBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '63328649'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/async-metadata.js#AsyncMetadataOutlet" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2122331904'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '721631744'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2085056768'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3267977033'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#ViewportBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2522418373'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/metadata/metadata-boundary.js#MetadataBoundary" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '879788997'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2396299436'
+}
+[0m[7m Server [0m  Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/client/components/builtin/global-error.js#" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>:1:18) {
+  environmentName: 'Server',
+  digest: '2396299436',
+  page: '/ar'
+}
+ HEAD /ar 500 in 10165ms
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ ⨯ Error: Could not find the module "/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/node_modules/next/dist/lib/metadata/generate/icon-mark.js#IconMark" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1647924809'
+}
+ ⨯ Failed to generate static paths for /[locale]:
+TypeError: __webpack_modules__[moduleId] is not a function
+    at eval (webpack-internal:///(rsc)/./src/app/layout.tsx:8:199)
+    at <unknown> (rsc)/./src/app/layout.tsx (/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js:117:1) {
+  type: 'TypeError'
+}
+ ⨯ Failed to generate static paths for /[locale]:
+TypeError: __webpack_modules__[moduleId] is not a function
+    at eval (webpack-internal:///(rsc)/./src/app/layout.tsx:8:199)
+    at <unknown> (rsc)/./src/app/layout.tsx (/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js:117:1) {
+  type: 'TypeError'
+}
+ ⨯ TypeError: __webpack_modules__[moduleId] is not a function
+    at eval (webpack-internal:///(rsc)/./src/app/layout.tsx:8:199)
+    at <unknown> (rsc)/./src/app/layout.tsx (/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js:117:1) {
+  type: 'TypeError',
+  page: '/ar'
+}
+ GET /ar 500 in 16359ms
+ ⨯ TypeError: __webpack_modules__[moduleId] is not a function
+    at eval (webpack-internal:///(rsc)/./src/app/layout.tsx:8:199)
+    at <unknown> (rsc)/./src/app/layout.tsx (/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js:117:1) {
+  type: 'TypeError',
+  page: '/ar'
+}
+ ⨯ TypeError: __webpack_modules__[moduleId] is not a function
+    at eval (webpack-internal:///(rsc)/./src/app/layout.tsx:8:199)
+    at <unknown> (rsc)/./src/app/layout.tsx (/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js:117:1) {
+  type: 'TypeError',
+  page: '/ar'
+}
+ GET /favicon.ico 500 in 12757ms
+ GET /ar 500 in 12740ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2s (1081 modules)
+ GET /ar 404 in 2958ms
+ ⨯ [Error: ENOENT: no such file or directory, open '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js'] {
+  errno: -2,
+  syscall: 'open',
+  code: 'ENOENT',
+  path: '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js',
+  page: '/ar'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/pages/_document.js'] {
+  errno: -2,
+  syscall: 'open',
+  code: 'ENOENT',
+  path: '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/pages/_document.js'
+}
+ GET /ar 500 in 11076ms
+ ⨯ [Error: ENOENT: no such file or directory, open '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/favicon.ico/route.js'] {
+  errno: -2,
+  syscall: 'open',
+  code: 'ENOENT',
+  path: '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/favicon.ico/route.js',
+  page: '/favicon.ico'
+}
+ GET /favicon.ico 500 in 209ms
+ ⨯ [Error: ENOENT: no such file or directory, open '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js'] {
+  errno: -2,
+  syscall: 'open',
+  code: 'ENOENT',
+  path: '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/app/[locale]/page.js',
+  page: '/ar'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/pages/_document.js'] {
+  errno: -2,
+  syscall: 'open',
+  code: 'ENOENT',
+  path: '/mnt/c/mnt/c/ClaudeWorkspace/suda-edu-ai/.next/server/pages/_document.js'
+}
+ HEAD /ar 500 in 336ms
+[?25h
