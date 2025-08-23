@@ -303,7 +303,7 @@
 - [x] T076 : Write component tests for critical UI components    Status : 🟢
   Priority : 🚨 High | Effort : 6 | Dependencies : T075, T025, @docs/component-library.md | Assignee : QA/Dev Team | Due Date : Week 11 Day 4
 
-- [ ] T077 : Create API endpoint tests for all tRPC procedures    Status : 🔴
+- [x] T077 : Create API endpoint tests for all tRPC procedures    Status : 🟢
   Priority : 🚨 High | Effort : 5 | Dependencies : T075, T049, @docs/api-endpoints.md | Assignee : Backend Dev | Due Date : Week 11 Day 4
 
 - [ ] T078 : Build database operation tests    Status : 🔴
